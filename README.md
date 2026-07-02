@@ -1,0 +1,2 @@
+# KalshiBOTWX
+Weather trading bot
